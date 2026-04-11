@@ -1,4 +1,4 @@
-# Happy Birthday App
+# Visit Card App
 
 Приложение визитной карточки с использованием Jetpack Compose.
 
