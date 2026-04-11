@@ -20,6 +20,10 @@ Android-приложение, которое отображает аватар �
 - **Минимальная версия Android:** API 24 (Android 7.0 Nougat)
 - **Среда разработки:** Android Studio
 
+## Результат
+<img width="437" height="876" alt="image" src="https://github.com/user-attachments/assets/8ca5660a-c5c9-49af-ac5d-e86bb721306b" />
+
+
 ## Авторы
 
 - Курникова М.С.
