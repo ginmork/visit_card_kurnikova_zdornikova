@@ -1,3 +1,10 @@
 <resources>
     <string name="app_name">visit_card</string>
+    <string name="username">\@kurnikova_milana</string>
+    <string name="phone">+7 (931) 331–14–63</string>
+    <string name="email">kurnikova@gmail.com</string>
+    <string name="description">Устала</string>
+    <string name="fullname">Курникова Милана Станиславовна</string>
+    <string name="contentDescription">Фото профиля</string>
+    <string name="IconsDescription">Иконки контактов (телефон, почта, поделиться)</string>
 </resources>
