@@ -108,23 +108,27 @@ fun ContactRow(icon: androidx.compose.ui.graphics.vector.ImageVector, text: Stri
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.Center
     ) {
-        Icon(
-            imageVector = icon,
-            contentDescription = stringResource(R.string.IconsDescription),
-            tint = colorResource(id=R.color.pink),
-            modifier = Modifier.size(24.dp)
-        )
+        Row(modifier = Modifier.wrapContentWidth().padding(start = 110.dp)) {
+            Icon(
+                imageVector = icon,
+                contentDescription = stringResource(R.string.IconsDescription),
+                tint = colorResource(id = R.color.pink),
+                modifier = Modifier.size(24.dp)
+            )
 
-        Spacer(modifier = Modifier.width(16.dp))
+            Spacer(modifier = Modifier.width(16.dp))
 
-        Text(
-            text = text,
-            fontSize = 16.sp,
-            color = Color.Black,
-            fontWeight = FontWeight.Normal
-        )
+            Text(
+                text = text,
+                fontSize = 16.sp,
+                color = Color.Black,
+                fontWeight = FontWeight.Normal,
+                modifier = Modifier.weight(1f)
+            )
+        }
     }
 }
+
 
 @Preview(showBackground = true)
 @Composable
