@@ -21,7 +21,7 @@ Android-приложение, которое отображает аватар �
 - **Среда разработки:** Android Studio
 
 ## Результат
-<img width="437" height="876" alt="image" src="https://github.com/user-attachments/assets/8ca5660a-c5c9-49af-ac5d-e86bb721306b" />
+<img width="434" height="885" alt="image" src="https://github.com/user-attachments/assets/c3012bee-a616-4270-b0cf-fa5ad98b2b46" />
 
 
 ## Авторы
