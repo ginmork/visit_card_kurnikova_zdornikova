@@ -1,6 +1,7 @@
 package com.example.visit_card
 
 import android.os.Bundle
+import androidx.compose.ui.res.colorResource
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.Image
@@ -14,7 +15,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -60,7 +60,7 @@ fun BusinessCard() {
                 text = stringResource(R.string.fullname),
                 fontSize = 28.sp,
                 fontWeight = FontWeight.Bold,
-                color = Color(0xFFFFB6C1),
+                color = colorResource(id=R.color.pink),
                 textAlign = TextAlign.Center
             )
 
@@ -111,7 +111,7 @@ fun ContactRow(icon: androidx.compose.ui.graphics.vector.ImageVector, text: Stri
         Icon(
             imageVector = icon,
             contentDescription = stringResource(R.string.IconsDescription),
-            tint = Color(0xFFFFB6C1),
+            tint = colorResource(id=R.color.pink),
             modifier = Modifier.size(24.dp)
         )
 
